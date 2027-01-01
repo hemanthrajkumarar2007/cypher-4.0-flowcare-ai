@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="190" viewBox="0 0 840 190" role="img" aria-labelledby="t d">
+  <title id="t">FlowCare AI (BedFlow-AI) — Hospital Operations Intelligence</title>
+  <desc>Full-stack operational bottleneck detection, root-cause causal reasoning, and priority queue platform built for Cypher 2026.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0A0A0A"/>
+      <stop offset="65%" stop-color="#111111"/>
+      <stop offset="100%" stop-color="#17110C"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="90%" cy="20%" r="48%">
+      <stop offset="0%" stop-color="#F97316" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#0A0A0A" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="line" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F97316" stop-opacity="0"/>
+      <stop offset="25%" stop-color="#F97316" stop-opacity="0.9"/>
+      <stop offset="75%" stop-color="#FB923C" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#F97316" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="g" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#FFFFFF" stroke-opacity="0.03" stroke-width="1"/>
+    </pattern>
+    <clipPath id="c"><rect width="840" height="190" rx="14"/></clipPath>
+    <style>
+      .s { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif; }
+      .m { font-family: 'SFMono-Regular', 'JetBrains Mono', Consolas, monospace; }
+    </style>
+  </defs>
+  <g clip-path="url(#c)">
+    <rect width="840" height="190" fill="url(#bg)"/>
+    <rect width="840" height="190" fill="url(#g)"/>
+    <rect width="840" height="190" fill="url(#glow)"/>
+    <circle cx="760" cy="95" r="56" fill="none" stroke="#FFFFFF" stroke-opacity="0.05"/>
+    <circle cx="760" cy="95" r="34" fill="none" stroke="#F97316" stroke-opacity="0.22"/>
+    <circle cx="760" cy="95" r="4" fill="#F97316" fill-opacity="0.7"/>
+    <text class="m" x="42" y="46" font-size="10.5" fill="#F97316" letter-spacing="1.4" font-weight="600">APPLIED AI  ·  CYPHER 2026 HACKATHON</text>
+    <text class="s" x="42" y="96" font-size="38" font-weight="700" fill="#FAFAFA" letter-spacing="-0.8">FlowCare AI</text>
+    <text class="s" x="42" y="126" font-size="15" fill="#A3A3A3">Hospital operations intelligence, causal bottleneck analysis &amp; review queue.</text>
+    <text class="m" x="42" y="158" font-size="11.5" fill="#737373">Python  ·  FastAPI  ·  Pydantic  ·  React 18  ·  TypeScript  ·  Vite  ·  Pytest</text>
+    <rect x="0" y="187" width="840" height="3" fill="url(#line)"/>
+  </g>
+  <rect x="0.5" y="0.5" width="839" height="189" rx="13.5" fill="none" stroke="#262626"/>
+</svg>
